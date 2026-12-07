@@ -23,7 +23,7 @@ GINO range tous tes projets dans une interface holographique, te dit quoi faire 
 
 ## Ce qu'il fait
 
-| | |
+| Fonction | Concrètement |
 |---|---|
 | **Tes projets en hologramme** | Chaque projet devient une bulle. Plus il compte, plus elle est grosse et proche du noyau. Un clic : tâches, liens, dossiers, notes. |
 | **Tu lui parles, il range** | « Ajoute à la chaîne YouTube : monter la vidéo pour vendredi. » La tâche est créée, datée et classée. |
